@@ -1,0 +1,127 @@
+{
+  "settings": {
+    "subjectName": "برمجة منطقية (ذكاء اصطناعي)",
+    "subjectNameEn": "applied-stats-data-science",
+    "year": "2025-2026",
+    "academicYear": 4,
+    "theme": "amber-default",
+    "enabledLectures": true,
+    "department": "القسم"
+  },
+  "title": "برمجة منطقية (ذكاء اصطناعي) — applied-stats-data-science",
+  "subtitle": "دليل دراسي تفاعلي",
+  "files": [
+    {
+      "path": "par1.md",
+      "num": 1,
+      "icon": "📌",
+      "matIcon": "school",
+      "badge": "المحاضرة ١"
+    },
+    {
+      "path": "par2.md",
+      "num": 2,
+      "icon": "📖",
+      "matIcon": "menu_book",
+      "badge": "المحاضرة ٢"
+    },
+    {
+      "path": "par3.md",
+      "num": 3,
+      "icon": "💻",
+      "matIcon": "code",
+      "badge": "المحاضرة ٣"
+    },
+    {
+      "path": "par4.md",
+      "num": 4,
+      "icon": "🎯",
+      "matIcon": "quiz",
+      "badge": "المحاضرة ٤"
+    },
+    {
+      "path": "par5-sec1.md",
+      "num": 5,
+      "icon": "📝",
+      "matIcon": "description",
+      "badge": "المحاضرة ٥ — جزء ١"
+    },
+    {
+      "path": "par5-sec2.md",
+      "num": 5,
+      "icon": "📌",
+      "matIcon": "school",
+      "badge": "المحاضرة ٥ — جزء ٢"
+    },
+    {
+      "path": "par5-sec3.md",
+      "num": 5,
+      "icon": "📖",
+      "matIcon": "menu_book",
+      "badge": "المحاضرة ٥ — جزء ٣"
+    },
+    {
+      "path": "par6.md",
+      "num": 6,
+      "icon": "💻",
+      "matIcon": "code",
+      "badge": "المحاضرة ٦"
+    },
+    {
+      "path": "par7-sec1.md",
+      "num": 7,
+      "icon": "🎯",
+      "matIcon": "quiz",
+      "badge": " الملحق — جزء ١"
+    },
+    {
+      "path": "par7-sec2.md",
+      "num": 7,
+      "icon": "📝",
+      "matIcon": "description",
+      "badge": " الملحق — جزء ٢"
+    },
+    {
+      "path": "par7-sec3.md",
+      "num": 7,
+      "icon": "📌",
+      "matIcon": "school",
+      "badge": "المحاضرة ٧ — جزء ٣"
+    },
+    {
+      "path": "par7-sec5.md",
+      "num": 7,
+      "icon": "📖",
+      "matIcon": "menu_book",
+      "badge": " الملحق — جزء ٥"
+    },
+    {
+      "path": "par7-sec6.md",
+      "num": 7,
+      "icon": "💻",
+      "matIcon": "code",
+      "badge": " الملحق — جزء ٦"
+    },
+    {
+      "path": "par7-sec7.md",
+      "num": 7,
+      "icon": "🎯",
+      "matIcon": "quiz",
+      "badge": " الملحق — جزء ٧"
+    }
+  ],
+  "lectureIcons": [
+    "📌",
+    "📖",
+    "💻",
+    "🎯",
+    "📝"
+  ],
+  "lectureMatIcons": [
+    "school",
+    "menu_book",
+    "code",
+    "quiz",
+    "description"
+  ]
+}

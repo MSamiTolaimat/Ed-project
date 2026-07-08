@@ -1,0 +1,35 @@
+{
+  "settings": {
+    "subjectName": "2 - اللغة الانجليزية التخصصية",
+    "subjectNameEn": "Android Development Fundamentals (Full Theory)",
+    "year": "2025-2026",
+    "academicYear": 4,
+    "theme": "kotlin-pink-blue",
+    "department": "نظري"
+  },
+  "title": "2 - اللغة الانجليزية التخصصية — Android Development Fundamentals (Full Theory)",
+  "subtitle": "منصة أندرويد كوتلن Compose",
+  "files": [
+    {
+      "path": "par5.md",
+      "num": 5,
+      "icon": "📌",
+      "matIcon": "school",
+      "badge": "المحاضرة ٥"
+    }
+  ],
+  "lectureIcons": [
+    "📌",
+    "📖",
+    "💻",
+    "🎯",
+    "📝"
+  ],
+  "lectureMatIcons": [
+    "school",
+    "menu_book",
+    "code",
+    "quiz",
+    "description"
+  ]
+}

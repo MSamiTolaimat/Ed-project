@@ -1,0 +1,27 @@
+{
+  "settings": {
+    "subjectName": "software-engineering",
+    "subjectNameEn": "software-engineering",
+    "year": "2025-2026",
+    "academicYear": 4,
+    "theme": "software-purple",
+    "department": "القسم"
+  },
+  "title": "software-engineering — software-engineering",
+  "subtitle": "دليل دراسي تفاعلي",
+  "files": [],
+  "lectureIcons": [
+    "📌",
+    "📖",
+    "💻",
+    "🎯",
+    "📝"
+  ],
+  "lectureMatIcons": [
+    "school",
+    "menu_book",
+    "code",
+    "quiz",
+    "description"
+  ]
+}

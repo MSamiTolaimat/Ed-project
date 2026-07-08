@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "subjectName": "التحليل العددي 1",
+    "subjectNameEn": "Numerical Analysis 1",
+    "year": "2025-2026",
+    "academicYear": 1,
+    "theme": "gis-earth",
+    "enabledLectures": true,
+    "department": "القسم النظري"
+  },
+  "title": "التحليل العددي 1 — Numerical Analysis 1",
+  "subtitle": "أخطاء + فروق + استيفاء + معادلات",
+  "files": [
+    {
+      "path": "par1.md",
+      "num": 1,
+      "icon": "📌",
+      "matIcon": "school",
+      "badge": "المحاضرة ١"
+    },
+    {
+      "path": "par2.md",
+      "num": 2,
+      "icon": "📖",
+      "matIcon": "menu_book",
+      "badge": "المحاضرة ٢"
+    }
+  ],
+  "lectureIcons": [
+    "📌",
+    "📖",
+    "💻",
+    "🎯",
+    "📝"
+  ],
+  "lectureMatIcons": [
+    "school",
+    "menu_book",
+    "code",
+    "quiz",
+    "description"
+  ]
+}
